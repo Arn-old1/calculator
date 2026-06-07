@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image" href="cal.png" />
+    <link rel="stylesheet" href="app.css" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div class="all">
+      <div class="Calculator">
+        <input id="display" readonly />
+
+        <br />
+        <div class="keys">
+          <button onclick="oppendToDisplay('+')" class="fuction-btn">+</button>
+          <button onclick="oppendToDisplay('2')">2</button>
+          <button onclick="oppendToDisplay('6')">6</button>
+          <button onclick="oppendToDisplay('1')">1</button>
+          <button onclick="oppendToDisplay('-')" class="fuction-btn">-</button>
+          <button onclick="oppendToDisplay('3')">3</button>
+          <button onclick="oppendToDisplay('4')">4</button>
+          <button onclick="oppendToDisplay('5')">5</button>
+          <button onclick="oppendToDisplay('*')" class="fuction-btn">x</button>
+          <button onclick="oppendToDisplay('7')">7</button>
+          <button onclick="oppendToDisplay('8')">8</button>
+          <button onclick="oppendToDisplay('9')">9</button>
+          <button onclick="oppendToDisplay('/')" class="fuction-btn">/</button>
+          <button onclick="oppendToDisplay('.')">.</button>
+          <button onclick="oppendToDisplay('0')">0</button>
+          <button onclick="calulate()">=</button>
+          <button onclick="clearDisplay()" class="fuction-btn">C</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
